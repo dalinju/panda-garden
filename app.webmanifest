@@ -1,0 +1,23 @@
+{
+  "name": "小熊猫的寻宝屋",
+  "short_name": "寻宝屋",
+  "id": "./",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "background_color": "#fff5da",
+  "theme_color": "#fff5da",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
