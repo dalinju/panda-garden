@@ -259,3 +259,28 @@ button[data-cloud]{white-space:nowrap}
 .getApp[data-ok=yes]:before{content:"";height:7px;width:7px;border-radius:50%;background:#20a377}
 @media(max-width:430px){header .tools .cream.getApp{font-size:12px;min-height:39px;padding-inline:9px}.tools{gap:6px}.cloudPanel{padding:13px}}
 @media(max-width:355px){.getApp[data-ok=yes]:before{display:none}header .tools .cream.getApp{padding-inline:6px}.tools{gap:5px}}
+.walkDemo,.walkDirs,.mycode,.walkActions,.walkGame{display:flex;align-items:center;justify-content:center;gap:9px}
+.walkDemo{font-size:36px;padding:22px;margin:20px auto;background:#e2f6d0;border-radius:22px}
+.walkGame{flex-direction:column;margin:5px 0 10px;gap:8px;--key:clamp(43px,12vw,51px)}
+.meadow{width:min(92%,clamp(166px,26vh,228px));display:grid;grid-template-columns:repeat(4,1fr);padding:6px;background:#81b877;gap:3px;border-radius:16px;box-shadow:0 4px 0 #498365;margin-bottom:6px}
+.meadow span{aspect-ratio:1;display:grid;place-items:center;font-size:clamp(21px,3.8vh,33px);line-height:1;border-radius:9px;user-select:none}
+.meadow .turf{background:#a6d886;font-size:16px}
+.meadow .stone{background:#ffefc2;box-shadow:inset 0 -3px #e9c288}
+.meadow .bunny{background:#fff;outline:2px solid #ef921d}
+.mycode{gap:4px}
+.mycode button,.walkDirs button{font:700 27px/1 system-ui,sans-serif;min-height:44px;width:var(--key);padding:0;border-radius:13px;touch-action:manipulation}
+.mycode button{border:2px solid #bc8e54;background:#fff4d6;color:#723f21}
+.mycode button:disabled{border-style:dashed;color:#956836;opacity:.72}
+.mycode .edit,.mycode .moving{color:#492913;border-color:#d5671a;background:#ffd673;box-shadow:0 0 0 2px #fff}
+.walkDirs button{background:#147563;color:#fff;box-shadow:0 3px 0 #0e4937;border:none;height:var(--key)}
+.walkActions{width:100%;margin-top:4px}.walkActions button{min-height:44px;min-width:28%;padding:8px 15px}
+#walkNote{font-size:15px;font-weight:700;line-height:1.5;color:#754423;text-align:center}
+#box.quiz:has(.walkGame) #stem{font-size:clamp(17px,2.25vh,22px);line-height:1.35;margin:5px 0 10px}
+#box.quiz:has(.walkGame) .hint{font-size:15px;line-height:1.4;margin:5px auto}
+@media(max-width:760px),(max-height:800px){
+#box.quiz:not(.withcam):has(.walkGame) .leftquiz,#box.quiz:has(.walkGame) .levelstory{display:none}
+#box.quiz:not(.withcam):has(.walkGame) .quizbody{display:block}
+#box.quiz:has(.walkGame) .progress{margin:5px 0}
+.walkGame{gap:5px}#box.quiz:has(.walkGame) .plain{padding-block:4px}
+}
+@media(max-height:660px){.walkGame .meadow{width:147px}#box.quiz:has(.walkGame) .task>.row:first-child{display:none}}
